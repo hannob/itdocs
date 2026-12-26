@@ -4,6 +4,10 @@
 
 See also: http://linuxfocus.org/~guido/scripts/spin-down-usb-hard-drive-linux.html
 
+Alternatively, spin-down can be achieved with:
+
+`hdparm -y [device]`
+
 # Check USB speed
 
 `lsusb -t`
